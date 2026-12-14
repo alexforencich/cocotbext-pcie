@@ -47,3 +47,17 @@ Models of the Intel Stratix 10 H-Tile/L-Tile PCIe hard cores are included in `co
 #### Intel P-Tile
 
 Models of the Intel P-Tile PCIe hard cores are included in `cocotbext.pcie.intel.ptile`.  These modules can be used in combination with the PCIe BFM to test an HDL design that targets Intel Stratix 10 DX or Agilex F series FPGAs that contain P-Tiles, up to PCIe gen 4 x16.  The models currently only support operation as a device, not as a root port.
+
+#### Intel Arria 10
+
+Models of the Intel Arria 10 Avalon-ST PCIe hard core are included in `cocotbext.pcie.intel.a10`.  These modules can be used in combination with the PCIe BFM to test an HDL design that targets Intel Arria 10 GX, GT, and SX series FPGAs, up to PCIe gen 3 x8.  The models support the 256-bit Avalon-ST interface with a single packet per cycle.  The models currently only support operation as a device, not as a root port.
+
+#### Intel Stratix V
+
+Models of the Intel Stratix V Avalon-ST PCIe hard core are included in `cocotbext.pcie.intel.s5`.  These modules can be used in combination with the PCIe BFM to test an HDL design that targets Intel Stratix V GX, GS, and GT series FPGAs, up to PCIe gen 3 x8.  The models support the 256-bit Avalon-ST interface with a single packet per cycle.  The models currently only support operation as a device, not as a root port.
+
+#### Xilinx 7 Series
+
+Models of the Xilinx 7 Series Integrated Block for PCI Express (pcie_7x) are included in `cocotbext.pcie.xilinx.series7`.  These modules can be used in combination with the PCIe BFM to test an HDL design that targets Xilinx Artix 7, Kintex 7, Virtex 7, or Zynq 7000 series FPGAs that use the gen 2 integrated block, up to PCIe gen 2 x8, with a 64-bit or 128-bit AXI stream interface.  The models currently only support operation as a device, not as a root port.
+
+The Arria 10, Stratix V, and 7 Series models were developed with the assistance of AI tools.
